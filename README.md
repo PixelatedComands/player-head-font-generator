@@ -22,7 +22,7 @@ After that, you should be able to simply run the python file, input your wanted 
 (No libraries that are not included in python by default are required.)
 ## Feedback
 
-If someone asks, I'll create a website for the tool and also try to exapand on the flexibility of adding new fonts.
+If someone asks, I'll create a website for the tool and also try to expand on the flexibility of adding new fonts.
 
 @pixelatedcomands on Discord.
 
