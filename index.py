@@ -11,9 +11,12 @@ FONTS = {
             "C": "MHF_AlphabetC",
         }
     },
-    
+    #rainbow letters font
     "rainbow_letters": {
+        #allows for custom textures
         "default_format": "base64",
+
+        # Mapping: <letter/character, texture value found on (for example) https://minecraft-heads.com/
         "mapping": {
             "Z": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWEyNGIwZjZjMTg0ZmYxNzM2ODZjN2QxMjhkZjUzNmQxMGI3MjgwZjgwMDg2MzZhNTU0NmYxYzc3NzIzNDM1NCJ9fX0=",
             "Y": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWFkMzBlOWUyNTcwNWM1MWI4NDZlNzRlNzc3OTYyM2I2OWMwNzQ0NjQ1ZGEwMDA0ZDRkYjBmZTQ2MzM2ZmY4ZSJ9fX0=",
@@ -80,7 +83,7 @@ FONTS = {
 }
 
 def build_head_component(char: str, font_name: str) -> dict:
-    """Builds the specific JSON object structure for a given character and font."""
+
     font = FONTS.get(font_name, FONTS["classic_mojang"])
     mapping = font["mapping"]
     fmt = font["default_format"]
@@ -103,10 +106,10 @@ def build_head_component(char: str, font_name: str) -> dict:
                             "value": data
                         }
                     ]
-                }, "color": "white" # ensures the font doesnt go goofy in lore and stuff
+                }, "color": "white" # removes the possiblity of color warping in lore.
             }
             
-    #returns normal letter if thing isnt found
+    #returns normal letter if player head is not found.
     return char
 
 
